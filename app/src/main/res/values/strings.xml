@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">projecrt</string>
+<string-array name="texts">
+    <item>Pierwszy napis</item>
+    <item>Drugi napis</item>
+    <item>Trzeci napis</item>
+</string-array>
+</resources>
